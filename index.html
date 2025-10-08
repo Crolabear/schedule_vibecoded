@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lane Scheduling System</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+    <div class="container">
+        <header>
+            <h1>Lane Scheduling System</h1>
+            <div class="controls">
+                <button id="addUser">Add User</button>
+                <button id="generateSchedule">Generate Schedule</button>
+                <button id="exportSchedule">Export</button>
+                <button id="importSchedule">Import</button>
+                <input type="file" id="importFile" accept=".json" style="display: none;">
+            </div>
+        </header>
+
+        <div class="main-content">
+            <div class="sidebar">
+                <h3>Users</h3>
+                <div id="usersList"></div>
+            </div>
+
+            <div class="schedule-container">
+                <div class="day-navigation">
+                    <button id="prevDay">← Previous</button>
+                    <h2 id="currentDayTitle">Monday</h2>
+                    <button id="nextDay">Next →</button>
+                    <div class="view-toggle">
+                        <button id="stationView" class="active">Station View</button>
+                        <button id="userView">User View</button>
+                    </div>
+                </div>
+                <div class="hotkey-info">
+                    <small>Hotkeys: Press 1-9 to assign users, B to block/unblock, Backspace to delete, Drag to select
+                        multiple</small>
+                </div>
+                <div id="scheduleGrid"></div>
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
